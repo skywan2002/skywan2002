@@ -1,5 +1,7 @@
 ## Hi there 👋
+## LeetCode Statistics
 
+[![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark&ext=heatmap)](https://leetcode.com/u/skywan/)
 <!--
 **skywan2002/skywan2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
